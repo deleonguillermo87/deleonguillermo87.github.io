@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guillermo De León | Portafolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-white/70 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <span class="font-bold text-lg text-slate-900">G. De León</span>
+            <div class="flex gap-6 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-slate-900 transition-colors">Sobre mí</a>
+                <a href="#stack" class="hover:text-slate-900 transition-colors">Stack</a>
+                <a href="#projects" class="hover:text-slate-900 transition-colors">Proyectos</a>
+                <a href="#experience" class="hover:text-slate-900 transition-colors">Trayectoria</a>
+                <a href="#contact" class="hover:text-slate-900 transition-colors">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 md:py-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-12">
+            <div class="space-y-4 max-w-2xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
+                    Disponible para oportunidades
+                </div>
+                <h1 class="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight">
+                    Hola, soy Guillermo De León
+                </h1>
+                <p class="text-xl sm:text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                    Ingeniero Industrial & Desarrollador Full-Stack | Backend & Datos
+                </p>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                    Uno la visión analítica y operativa de la Ingeniería Industrial con el desarrollo Full-Stack y de datos. Diseño y construyo soluciones de punta a punta: desde microservicios en Java/Spring Boot y plataformas en Angular hasta integración de IA y pipelines ETL con PySpark.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#projects" class="px-6 py-3 bg-slate-900 text-white rounded-lg font-medium hover:bg-slate-800 transition-all shadow-sm">
+                        Ver Proyectos
+                    </a>
+                    <a href="#contact" class="px-6 py-3 border border-slate-300 text-slate-700 rounded-lg font-medium hover:bg-slate-50 transition-all">
+                        Contacto Directo
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Tarjeta de contacto rápido -->
+            <div class="w-full md:w-80 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-slate-900 flex items-center justify-center font-bold text-white text-lg">
+                        GDL
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-slate-900">Guillermo De León</h3>
+                        <p class="text-xs text-slate-500">Barranquilla, Colombia</p>
+                    </div>
+                </div>
+                <div class="border-t border-slate-100 pt-4 space-y-2.5 text-sm text-slate-600">
+                    <a href="https://github.com/deleonguillermo87" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-blue-600 transition-colors">
+                        <i class="fa-brands fa-github text-slate-700 w-4"></i> github.com/deleonguillermo87
+                    </a>
+                    <a href="https://www.linkedin.com/in/guillermodeleonrojano" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-blue-600 transition-colors">
+                        <i class="fa-brands fa-linkedin text-blue-600 w-4"></i> /in/guillermodeleonrojano
+                    </a>
+                    <a href="mailto:delonguillermo87@gmail.com" class="flex items-center gap-2 hover:text-blue-600 transition-colors">
+                        <i class="fa-solid fa-envelope text-slate-500 w-4"></i> delonguillermo87@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sobre Mí -->
+    <section id="about" class="py-16 bg-white border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-sm font-semibold uppercase tracking-wider text-blue-600">Sobre mí</h2>
+            <p class="mt-2 text-3xl font-bold text-slate-900">Visión de procesos + Ingeniería de Software</p>
+            <p class="mt-4 text-slate-600 max-w-3xl leading-relaxed">
+                Mi perfil une la experiencia real liderando operaciones, inventarios y cadenas de suministro con la construcción de sistemas técnicos robustos. Me enfoco en diseñar software limpio, trazable y observable —desde microservicios seguros con JWT y pruebas automatizadas hasta flujos de datos analíticos— asegurando que cada solución resuelva problemas reales de negocio.
+            </p>
+        </div>
+    </section>
+
+    <!-- Stack Tecnológico -->
+    <section id="stack" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-sm font-semibold uppercase tracking-wider text-blue-600">Stack Tecnológico</h2>
+        <p class="mt-2 text-3xl font-bold text-slate-900">Herramientas y Tecnologías</p>
+        
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Backend -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                <h3 class="font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-server text-blue-600"></i> Backend & IA
+                </h3>
+                <ul class="space-y-1.5 text-sm text-slate-600">
+                    <li class="font-medium text-slate-800">Java & Spring Boot</li>
+                    <li class="text-xs text-slate-500 pl-3 border-l-2 border-slate-200">Arquitectura Hexagonal, Spring Security, JWT, Swagger/OpenAPI</li>
+                    <li class="font-medium text-slate-800 pt-2">Python & Integración IA</li>
+                    <li class="text-xs text-slate-500 pl-3 border-l-2 border-slate-200">APIs inteligentes y automatización</li>
+                </ul>
+            </div>
+
+            <!-- Frontend -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                <h3 class="font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-code text-blue-600"></i> Frontend
+                </h3>
+                <ul class="space-y-1.5 text-sm text-slate-600">
+                    <li class="font-medium text-slate-800">Angular</li>
+                    <li class="font-medium text-slate-800">JavaScript (ES6+) / TypeScript</li>
+                    <li class="font-medium text-slate-800">HTML5 & CSS3</li>
+                    <li class="font-medium text-slate-800">Tailwind CSS</li>
+                </ul>
+            </div>
+
+            <!-- Datos -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                <h3 class="font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-database text-blue-600"></i> Ingeniería de Datos
+                </h3>
+                <ul class="space-y-1.5 text-sm text-slate-600">
+                    <li class="font-medium text-slate-800">Apache Spark / PySpark</li>
+                    <li class="font-medium text-slate-800">PostgreSQL & SQL</li>
+                    <li class="font-medium text-slate-800">Apache Parquet</li>
+                    <li class="text-xs text-slate-500 pt-1">Pipelines ETL, calidad y trazabilidad de datos</li>
+                </ul>
+            </div>
+
+            <!-- DevOps & Cloud -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                <h3 class="font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-cloud text-blue-600"></i> DevOps & Observabilidad
+                </h3>
+                <ul class="space-y-1.5 text-sm text-slate-600">
+                    <li class="font-medium text-slate-800">Docker & Docker Compose</li>
+                    <li class="font-medium text-slate-800">AWS (IAM, CLI)</li>
+                    <li class="font-medium text-slate-800">Git, GitHub & Linux</li>
+                    <li class="font-medium text-slate-800">Actuator, Prometheus & Postman</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Destacados -->
+    <section id="projects" class="py-20 bg-white border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-sm font-semibold uppercase tracking-wider text-blue-600">Portafolio</h2>
+            <p class="mt-2 text-3xl font-bold text-slate-900">Proyectos Destacados</p>
+            
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Proyecto 1: SkillBridge AI -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:border-blue-300 transition-colors">
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold">IA Integrada</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">SkillBridge AI</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Plataforma full-stack desplegada en producción con inteligencia artificial integrada que analiza perfiles y genera recomendaciones personalizadas de mentorías.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Java</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Spring Boot</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Angular</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">AI / LLM</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center text-sm">
+                        <a href="https://github.com/tsuhikuriislife-lab/SkillBridge-AI-JAVA-Angular-Celula-1" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-medium hover:underline flex items-center gap-1">
+                            Repositorio <i class="fa-brands fa-github text-xs"></i>
+                        </a>
+                        <!-- Reemplaza # con la URL donde tienes desplegado SkillBridge -->
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="text-indigo-600 font-medium hover:underline flex items-center gap-1">
+                            App Desplegada <i class="fa-solid fa-external-link text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2: Sistema de Tickets -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:border-blue-300 transition-colors">
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-server"></i>
+                            </div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold">Backend API</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Sistema de Tickets Multi-Sede</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            API REST empresarial para gestión de soporte técnico multi-sede: registro, priorización, asignación, escalamiento y cierre con trazabilidad completa, seguridad JWT, observabilidad y documentación en Swagger/Postman.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Java</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Spring Boot</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">JWT</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Swagger</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Observabilidad</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center text-sm">
+                        <a href="https://github.com/deleonguillermo87/Sistema-de-tickets-de-soporte" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-medium hover:underline flex items-center gap-1">
+                            Ver Código <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <span class="text-slate-500 text-xs">Swagger + Postman</span>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3: Taller PySpark -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:border-blue-300 transition-colors">
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-diagram-project"></i>
+                            </div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">Data / ETL</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Pipeline ETL con PySpark</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Procesamiento ETL de datos de clientes, productos, pedidos y líneas de pedido. Implementa reglas de validación conservando trazabilidad de filas rechazadas y exporta resultados analíticos en formato Parquet.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Python</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">PySpark</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">Parquet</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-medium">ETL</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center text-sm">
+                        <a href="https://github.com/deleonguillermo87/Taller-de-PySpark" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-medium hover:underline flex items-center gap-1">
+                            Ver Código <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trayectoria: Experiencia y Formación en 2 Columnas -->
+    <section id="experience" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+            
+            <!-- Columna 1: Experiencia Profesional -->
+            <div>
+                <h2 class="text-sm font-semibold uppercase tracking-wider text-blue-600">Trayectoria Laboral</h2>
+                <p class="mt-2 text-3xl font-bold text-slate-900">Experiencia Profesional</p>
+
+                <div class="mt-10 border-l-2 border-slate-200 ml-3 space-y-10">
+                    <!-- Cargo 1 -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-white shadow"></div>
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">Jefe de Logística</h3>
+                            <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded">Dic 2024 – Jun 2025</span>
+                        </div>
+                        <p class="text-sm font-semibold text-blue-600 mt-0.5">Ing. Civil Antonio Mario López Restrepo</p>
+                        <ul class="mt-3 space-y-1.5 text-sm text-slate-600 list-disc list-inside">
+                            <li>Planificación, control y supervisión integral de la cadena de suministro.</li>
+                            <li>Optimización de procesos de recepción, almacenamiento, inventarios y distribución.</li>
+                            <li>Resolución de incidencias operativas y aseguramiento del cumplimiento normativo.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Cargo 2 -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-white shadow"></div>
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">Logística de Producción</h3>
+                            <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded">May – Nov 2024</span>
+                        </div>
+                        <p class="text-sm font-semibold text-blue-600 mt-0.5">TECNOGLASS</p>
+                        <ul class="mt-3 space-y-1.5 text-sm text-slate-600 list-disc list-inside">
+                            <li>Planificación y coordinación de flujos operativos de producción.</li>
+                            <li>Supervisión y control de inventarios de materia prima y producto terminado.</li>
+                            <li>Análisis y solución de cuellos de botella en procesos productivos y logísticos.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Cargo 3 -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-white shadow"></div>
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">Asistente de Coordinador Logístico</h3>
+                            <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded">Ene – Dic 2023</span>
+                        </div>
+                        <p class="text-sm font-semibold text-blue-600 mt-0.5">MAQUI SPORTSWEAR SAS</p>
+                        <ul class="mt-3 space-y-1.5 text-sm text-slate-600 list-disc list-inside">
+                            <li>Control de inventarios, recepción de mercancía y organización de bodega.</li>
+                            <li>Gestión de despacho de pedidos y seguimiento de entregas a clientes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna 2: Formación Académica -->
+            <div>
+                <h2 class="text-sm font-semibold uppercase tracking-wider text-blue-600">Formación Académica</h2>
+                <p class="mt-2 text-3xl font-bold text-slate-900">Educación y Especialización</p>
+
+                <div class="mt-10 border-l-2 border-slate-200 ml-3 space-y-10">
+                    <!-- Ingeniería Industrial -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-800 border-4 border-white shadow"></div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">Ingeniería Industrial</h3>
+                            <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">Titulado</span>
+                        </div>
+                        <span class="text-sm text-slate-500">Formación Profesional Universitaria</span>
+                        <p class="mt-2 text-sm text-slate-600">Enfoque en optimización de procesos operativos, logística, análisis cuantitativo de datos, control de calidad y mejora continua.</p>
+                    </div>
+
+                    <!-- Diplomado en Gerencia de Proyectos -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-800 border-4 border-white shadow"></div>
+                        <h3 class="text-lg font-bold text-slate-900">Diplomado en Gerencia de Proyectos</h3>
+                        <span class="text-sm text-slate-500">Especialización en Gestión</span>
+                        <p class="mt-2 text-sm text-slate-600">Planificación, ejecución, control de alcance, riesgos y liderazgo de equipos multidisciplinarios orientados a entregables.</p>
+                    </div>
+
+                    <!-- Desarrollo de Software Riwi -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-800 border-4 border-white shadow"></div>
+                        <h3 class="text-lg font-bold text-slate-900">Desarrollo de Software (Ruta Básica y Avanzada)</h3>
+                        <span class="text-sm text-slate-500">Riwi</span>
+                        <p class="mt-2 text-sm text-slate-600">Entrenamiento intensivo en metodologías ágiles, arquitectura backend, desarrollo frontend moderno y despliegue de aplicaciones.</p>
+                    </div>
+
+                    <!-- SENA -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-800 border-4 border-white shadow"></div>
+                        <h3 class="text-lg font-bold text-slate-900">Análisis y Desarrollo de Software</h3>
+                        <span class="text-sm text-slate-500">SENA</span>
+                        <p class="mt-2 text-sm text-slate-600">Capacitación técnica en ciclo de vida del software, modelado de bases de datos relacionales, patrones de diseño y aseguramiento de calidad.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <footer id="contact" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <h2 class="text-3xl font-bold tracking-tight">¿Hablamos sobre tu próximo proyecto?</h2>
+            <p class="text-slate-400 max-w-xl mx-auto text-sm">
+                Disponible para roles como Desarrollador Backend, Full-Stack o Data Engineer. Conectemos directamente.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6 pt-4 text-slate-300">
+                <a href="https://www.linkedin.com/in/guillermodeleonrojano" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors flex items-center gap-2">
+                    <i class="fa-brands fa-linkedin text-xl text-blue-400"></i> LinkedIn
+                </a>
+                <a href="https://github.com/deleonguillermo87" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors flex items-center gap-2">
+                    <i class="fa-brands fa-github text-xl"></i> GitHub
+                </a>
+                <a href="mailto:delonguillermo87@gmail.com" class="hover:text-white transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-xl text-slate-400"></i> deleonguillermo87@gmail.com
+                </a>
+            </div>
+            <div class="pt-8 border-t border-slate-800 text-xs text-slate-500">
+                © <span id="year"></span> Guillermo De León. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
